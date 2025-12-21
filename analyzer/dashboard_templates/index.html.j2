@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>Performance Dashboard</title>
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;margin:20px}
+    .alert{background:#ffdede;padding:10px;border:1px solid #ff9c9c;margin-bottom:10px}
+    .panel{margin-bottom:20px}
+    img{max-width:100%}
+  </style>
+</head>
+<body>
+  <h1>Performance Dashboard</h1>
+  <p>Generated at: {{ generated_at }}</p>
+
+  {% if alerts %}
+    <div class="alert">
+      <h3>Alerts</h3>
+      <ul>
+        {% for a in alerts %}
+          <li>{{ a }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+  {% endif %}
+
+  <div class="panel">
+    <h2>Top SQL</h2>
+    {% if top_sql_img %}
+      <img src="images/{{ top_sql_img }}" alt="Top SQL"/>
+    {% else %}
+      <p>No SQL data</p>
+    {% endif %}
+  </div>
+
+  <div class="panel">
+    <h2>Wait Events</h2>
+    {% if waits_img %}
+      <img src="images/{{ waits_img }}" alt="Waits"/>
+    {% else %}
+      <p>No wait data</p>
+    {% endif %}
+  </div>
+
+  <div class="panel">
+    <h2>Session Summary</h2>
+    {% if session_summary %}
+      <pre>{{ session_summary | safe }}</pre>
+    {% else %}
+      <p>No session data</p>
+    {% endif %}
+  </div>
+
+  <div class="panel">
+    <h2>Resource Plan</h2>
+    {{ resource_plan_html | safe }}
+  </div>
+</body>
+</html>
+
