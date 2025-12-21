@@ -59,58 +59,57 @@ Run the full pipeline:
 
 ```text
 ┌──────────────┐
-│   pipeline.sh     │
+│  pipeline.sh │
 └──────┬───────┘
-         │
-         ▼
+       │
+       ▼
 ┌──────────────────────┐
-│        SQL Collection Layer │
-│        (run_collects.sh)    │
+│ SQL Collection Layer │
+│   (run_collects.sh)  │
 └──────┬───────────────┘
        │
        ▼
 ┌──────────────────────┐
-│        SQL Scripts          │
-│        sql/*.sql            │
-│                             │
-│        • AWR metadata       │
-│        • Top SQL            │
-│        • Wait events        │
-│        • Sessions           │
-│        • Resource plans     │
-│        • Index usage        │
-└──────┬───────────────┘
-         │
-         ▼
-┌──────────────────────┐
-│        CSV Outputs          │
-│        reports/csv/         │
-└──────┬───────────────┘
-         │
-         ▼
-┌──────────────────────┐
-│        Python Analyzer      │
-│        analyze_dashboard.py │
-│        (pandas processing)  │
-└──────┬───────────────┘
-          │
-          ▼
-┌──────────────────────┐
-│       Jinja2 Templates      │
-│       dashboard_templates/  │
+│    SQL Scripts       │
+│     sql/*.sql        │
+│                      │
+│   • AWR metadata     │
+│   • Top SQL          │
+│   • Wait events      │
+│   • Sessions         │
+│   • Resource plans   │
+│   • Index usage      │
 └──────┬───────────────┘
        │
        ▼
 ┌──────────────────────┐
-│       HTML Dashboards       │
-│        reports/html/        │
+│    CSV Outputs       │
+│    reports/csv/      │
+└──────┬───────────────┘
+       │
+       ▼
+┌──────────────────────┐
+│   Python Analyzer    │
+│ analyze_dashboard.py │
+│ (pandas processing)  │
+└──────┬───────────────┘
+       │
+       ▼
+┌──────────────────────┐
+│ Jinja2 Templates     │
+│dashboard_templates/  │
+└──────┬───────────────┘
+       │
+       ▼
+┌──────────────────────┐
+│  HTML Dashboards     │
+│   reports/html/      │
 └──────────────────────┘
 ```
 
 ### Mermaid Diagram (GitHub-rendered)
 
 ```mermaid
-graph TD
     A[pipeline.sh] --> B[run_collects.sh]
     B --> C[SQL Scripts
 (sql/*.sql)]
