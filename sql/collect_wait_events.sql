@@ -1,0 +1,12 @@
+SET MARKUP CSV ON DELIMITER ',' QUOTE OFF
+SET FEEDBACK OFF
+SET PAGESIZE 0
+SET LINESIZE 1000
+SPOOL &1
+SELECT wait_class, event, total_waits, time_waited/100 wait_s
+FROM v$system_event
+WHERE wait_class IS NOT NULL
+ORDER BY wait_s DESC;
+SPOOL OFF
+EXIT;
+

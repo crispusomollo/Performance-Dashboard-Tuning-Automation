@@ -1,0 +1,11 @@
+SET MARKUP CSV ON DELIMITER ',' QUOTE OFF
+SET FEEDBACK OFF
+SET PAGESIZE 0
+SET LINESIZE 1000
+SPOOL &1
+SELECT plan, group_or_subplan, cpu_p1, status
+FROM dba_rsrc_plan_directives
+WHERE plan IS NOT NULL;
+SPOOL OFF
+EXIT;
+
