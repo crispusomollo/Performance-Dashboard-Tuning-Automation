@@ -1,8 +1,4 @@
-Performance Dashboard & Tuning Automation
-
----
-
-# 🚀 Oracle Performance Dashboard & Tuning Automation
+# Oracle Performance Dashboard & Tuning Automation
 
 A **production-oriented Oracle performance monitoring and tuning automation framework** built to demonstrate real-world DBA and Performance Engineering practices.
 
