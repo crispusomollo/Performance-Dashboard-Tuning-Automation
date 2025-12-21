@@ -107,25 +107,6 @@ Run the full pipeline:
 └──────────────────────┘
 ```
 
-### Mermaid Diagram (GitHub-rendered)
-
-```mermaid
-    A[pipeline.sh] --> B[run_collects.sh]
-    B --> C[SQL Scripts
-(sql/*.sql)]
-    C --> D[CSV Outputs
-(reports/csv)]
-    D --> E[Python Analyzer
-(analyze_dashboard.py)]
-    E --> F[Jinja2 Templates]
-    F --> G[HTML Dashboards
-(reports/html)]
-
-    E --> H[Alert Utils]
-    H --> G
-```
-
-
 ---
 
 ## Directory Structure
