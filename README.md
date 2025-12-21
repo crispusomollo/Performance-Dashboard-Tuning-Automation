@@ -36,7 +36,7 @@ pip install pandas matplotlib jinja2 python-dotenv
 Navigate to the scripts directory:
 
 ```bash
-cd week03_perf_monitoring/project_week03_performance_dashboard/scripts
+cd performance_dashboard/scripts
 ```
 
 Make scripts executable:
