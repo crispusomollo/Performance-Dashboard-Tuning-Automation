@@ -6,7 +6,7 @@ Performance Dashboard & Tuning Automation
 
 A **production-oriented Oracle performance monitoring and tuning automation framework** built to demonstrate real-world DBA and Performance Engineering practices.
 
-Automated Oracle performance monitoring, analysis, and HTML dashboard generation using SQL*Plus and Python. Designed for DBAs and DevOps engineers who want repeatable, low-overhead performance visibility with optional tuning insights.
+Automated Oracle performance monitoring, analysis, and HTML dashboard generation using SQLPlus and Python. Designed for DBAs and DevOps engineers who want repeatable, low-overhead performance visibility with optional tuning insights.
 
 This project automates:
 
@@ -15,7 +15,7 @@ This project automates:
 * Visual dashboard generation
 * Repeatable, scheduled execution
 
-It is designed as a **portfolio project** for **DBA, Performance Engineer, and SRE roles**.
+It is designed as a **portfolio project** for **DBA, Performance Engineer, and SRE** roles.
 
 ---
 
